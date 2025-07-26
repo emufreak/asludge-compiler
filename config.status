@@ -431,7 +431,7 @@ Copyright (C) 2021 Free Software Foundation, Inc.
 This config.status script is free software; the Free Software Foundation
 gives unlimited permission to copy, distribute and modify it."
 
-ac_pwd='/home/uersu/opensludge'
+ac_pwd='/home/uersu/git/asludge-compiler'
 srcdir='.'
 INSTALL='/usr/bin/install -c'
 MKDIR_P='/usr/bin/mkdir -p'
@@ -632,30 +632,30 @@ S["COND_ENGINE_FALSE"]=""
 S["COND_ENGINE_TRUE"]="#"
 S["LIBOBJS"]=""
 S["host_os"]="linux-gnu"
-S["host_vendor"]="pc"
-S["host_cpu"]="x86_64"
-S["host"]="x86_64-pc-linux-gnu"
+S["host_vendor"]="unknown"
+S["host_cpu"]="aarch64"
+S["host"]="aarch64-unknown-linux-gnu"
 S["build_os"]="linux-gnu"
-S["build_vendor"]="pc"
-S["build_cpu"]="x86_64"
-S["build"]="x86_64-pc-linux-gnu"
+S["build_vendor"]="unknown"
+S["build_cpu"]="aarch64"
+S["build"]="aarch64-unknown-linux-gnu"
 S["LIBPNG_LIBS"]="-lpng16 -lz"
 S["LIBPNG_CFLAGS"]="-I/usr/include/libpng16"
 S["GLIB_LIBS"]="-lglib-2.0"
-S["GLIB_CFLAGS"]="-I/usr/include/glib-2.0 -I/usr/lib/x86_64-linux-gnu/glib-2.0/include"
+S["GLIB_CFLAGS"]="-I/usr/include/glib-2.0 -I/usr/lib/aarch64-linux-gnu/glib-2.0/include"
 S["GTK_LIBS"]="-lgthread-2.0 -pthread -lgtkglext-x11-1.0 -lgdkglext-x11-1.0 -lGLU -lGL -lXmu -lXt -lSM -lICE -lgdk-x11-2.0 -lgtk-x11-2.0 -lgdk-x11-2.0 -lpangocairo"\
 "-1.0 -latk-1.0 -lcairo -lgdk_pixbuf-2.0 -lgio-2.0 -lpangoft2-1.0 -lpango-1.0 -lgobject-2.0 -lharfbuzz -lfontconfig -lfreetype -Wl,--export-dynamic -"\
 "lgmodule-2.0 -pthread -lglib-2.0"
-S["GTK_CFLAGS"]="-pthread -I/usr/include/gtkglext-1.0 -I/usr/lib/x86_64-linux-gnu/gtkglext-1.0/include -I/usr/include/gtk-2.0 -I/usr/lib/x86_64-linux-gnu/gtk-2.0/inc"\
-"lude -I/usr/include/gtk-2.0 -I/usr/lib/x86_64-linux-gnu/gtk-2.0/include -I/usr/include/pango-1.0 -I/usr/include/atk-1.0 -I/usr/include/gdk-pixbuf-2."\
-"0 -I/usr/include/x86_64-linux-gnu -I/usr/include/pango-1.0 -I/usr/include/harfbuzz -I/usr/include/pango-1.0 -I/usr/include/libmount -I/usr/include/b"\
-"lkid -I/usr/include/fribidi -I/usr/include/cairo -I/usr/include/pixman-1 -I/usr/include/harfbuzz -I/usr/include/uuid -I/usr/include/freetype2 -I/usr"\
-"/include/libpng16 -I/usr/include/glib-2.0 -I/usr/lib/x86_64-linux-gnu/glib-2.0/include"
+S["GTK_CFLAGS"]="-pthread -I/usr/include/gtkglext-1.0 -I/usr/lib/aarch64-linux-gnu/gtkglext-1.0/include -I/usr/include/gtk-2.0 -I/usr/lib/aarch64-linux-gnu/gtk-2.0/i"\
+"nclude -I/usr/include/gtk-2.0 -I/usr/lib/aarch64-linux-gnu/gtk-2.0/include -I/usr/include/pango-1.0 -I/usr/include/atk-1.0 -I/usr/include/gdk-pixbuf"\
+"-2.0 -I/usr/include/aarch64-linux-gnu -I/usr/include/pango-1.0 -I/usr/include/harfbuzz -I/usr/include/pango-1.0 -I/usr/include/libmount -I/usr/inclu"\
+"de/blkid -I/usr/include/fribidi -I/usr/include/cairo -I/usr/include/pixman-1 -I/usr/include/harfbuzz -I/usr/include/uuid -I/usr/include/freetype2 -I"\
+"/usr/include/libpng16 -I/usr/include/glib-2.0 -I/usr/lib/aarch64-linux-gnu/glib-2.0/include"
 S["GL_LIBS"]=""
 S["GL_CFLAGS"]=""
 S["ENGINE_LIBS"]=""
 S["ENGINE_CFLAGS"]=""
-S["GLEW_LIBS"]="-L/usr/lib64 -lGLEW -lGL -lX11 -lGLU"
+S["GLEW_LIBS"]="-lGLEW -lGL -lX11 -lGLU"
 S["GLEW_CFLAGS"]=""
 S["COND_WIN32_FALSE"]=""
 S["COND_WIN32_TRUE"]="#"
@@ -701,12 +701,12 @@ S["mkdir_p"]="$(MKDIR_P)"
 S["MKDIR_P"]="/usr/bin/mkdir -p"
 S["INSTALL_STRIP_PROGRAM"]="$(install_sh) -c -s"
 S["STRIP"]=""
-S["install_sh"]="${SHELL} /home/uersu/opensludge/install-sh"
-S["MAKEINFO"]="${SHELL} '/home/uersu/opensludge/missing' makeinfo"
-S["AUTOHEADER"]="${SHELL} '/home/uersu/opensludge/missing' autoheader"
-S["AUTOMAKE"]="${SHELL} '/home/uersu/opensludge/missing' automake-1.16"
-S["AUTOCONF"]="${SHELL} '/home/uersu/opensludge/missing' autoconf"
-S["ACLOCAL"]="${SHELL} '/home/uersu/opensludge/missing' aclocal-1.16"
+S["install_sh"]="${SHELL} /home/uersu/git/asludge-compiler/install-sh"
+S["MAKEINFO"]="${SHELL} '/home/uersu/git/asludge-compiler/missing' makeinfo"
+S["AUTOHEADER"]="${SHELL} '/home/uersu/git/asludge-compiler/missing' autoheader"
+S["AUTOMAKE"]="${SHELL} '/home/uersu/git/asludge-compiler/missing' automake-1.16"
+S["AUTOCONF"]="${SHELL} '/home/uersu/git/asludge-compiler/missing' autoconf"
+S["ACLOCAL"]="${SHELL} '/home/uersu/git/asludge-compiler/missing' aclocal-1.16"
 S["VERSION"]="2.2.2"
 S["PACKAGE"]="sludge"
 S["CYGPATH_W"]="echo"
