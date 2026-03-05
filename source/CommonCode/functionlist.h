@@ -1,8 +1,8 @@
-/* 
+/*
 This is the list of the built in functions
 
 true or false states if it's a used function
-in the current version of the engine, 
+in the current version of the engine,
 but that value currently isn't used anywhere
 */
 
@@ -71,8 +71,8 @@ FUNC (true, rename)
 FUNC (true, stackSize)
 FUNC (true, pasteString)
 FUNC (true, startMusic)
-FUNC (true, setDefaultMusicVolume)	
-FUNC (true, setMusicVolume)	
+FUNC (true, setDefaultMusicVolume)
+FUNC (true, setMusicVolume)
 FUNC (true, stopMusic)
 FUNC (true, stopSound)
 FUNC (true, setFont)
@@ -174,3 +174,5 @@ FUNC (true, playMovie)
 FUNC (true, stopMovie)
 FUNC (true, pauseMovie)
 FUNC (true, addZBufferLayer)
+FUNC (true, printConsole)
+FUNC (TRUE, fadeColors)
