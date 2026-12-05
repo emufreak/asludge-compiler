@@ -63,6 +63,7 @@ int getFileType (const char * filename) {
 		} else if (	strcmp (compareMe, ".duc") == 0 ||
 					strcmp (compareMe, ".zbu") == 0 ||
 					strcmp (compareMe, ".par") == 0 ||	// ASludge: a baked particle effect (particlesLoad), copied as it is
+					strcmp (compareMe, ".fad") == 0 ||	// ASludge: a fade table (fadeTableLoad), copied as it is
 					strcmp (compareMe, ".png") == 0) {
 			reply = FILETYPE_RAW;
 		}
